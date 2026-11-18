@@ -20,3 +20,6 @@ Opstart:
 ## Sammenligning af værktøjer
 
 _Udfyldes i fase 2._
+
+## Semgrep
+Version: 1.186.0
